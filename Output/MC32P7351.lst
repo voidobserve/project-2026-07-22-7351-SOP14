@@ -1,5 +1,5 @@
-gplink-2.2.37 (Jan 22 2024)
-Listing File Generated: 2026-8-15  16:21:04
+gplink-2.2.37 (Sep 18 2025)
+Listing File Generated: 2026-11-27  17:32:28
  
  
 Address  Value    Disassembly              Source
@@ -2153,22 +2153,22 @@ Address  Value    Disassembly              Source
                                            ;;genSkipc:3291: created from rifx:013B5EFC
                                            ;	.line	486; "MC32P7351.c"	need_charge_cnt++;
 0003fc   6629     incr    0x29             	INCR	_adc_scan_handle_need_charge_cnt_65536_91
-                                           ;;unsigned compare: left < lit(0xAB3420=11220000), size=4
+                                           ;;unsigned compare: left < lit(0x895440=9000000), size=4
                                            _00413_DS_
-                                           ;	.line	490; "MC32P7351.c"	if (charge_time_cnt >= ((u32)3 * 60 * 60 * 1000 + (u32)7 * 60 * 1000) && 0 == flag_is_led_breath_disable) // 3h7min
+                                           ;	.line	490; "MC32P7351.c"	if (charge_time_cnt >= ((u32)2 * 60 * 60 * 1000 + (u32)30 * 60 * 1000) && 0 == flag_is_led_breath_disable) // 2h30min
 0003fd   3c00     movai   0                	MOVAI	0x00
 0003fe   487d     rsubar  0x7d             	RSUBAR	(_charge_time_cnt + 3)
 0003ff   e587     jbset   0x187, 0x2       	JBSET	PFLAG,2
 000400   a40b     goto    0x40b            	GOTO	_00646_DS_
-000401   3cab     movai   0xab             	MOVAI	0xab
+000401   3c89     movai   0x89             	MOVAI	0x89
 000402   487c     rsubar  0x7c             	RSUBAR	(_charge_time_cnt + 2)
 000403   e587     jbset   0x187, 0x2       	JBSET	PFLAG,2
 000404   a40b     goto    0x40b            	GOTO	_00646_DS_
-000405   3c34     movai   0x34             	MOVAI	0x34
+000405   3c54     movai   0x54             	MOVAI	0x54
 000406   487b     rsubar  0x7b             	RSUBAR	(_charge_time_cnt + 1)
 000407   e587     jbset   0x187, 0x2       	JBSET	PFLAG,2
 000408   a40b     goto    0x40b            	GOTO	_00646_DS_
-000409   3c20     movai   0x20             	MOVAI	0x20
+000409   3c40     movai   0x40             	MOVAI	0x40
 00040a   487a     rsubar  0x7a             	RSUBAR	_charge_time_cnt
                                            _00646_DS_
 00040b   e187     jbset   0x187, 0         	JBSET	PFLAG,0
@@ -3427,7 +3427,7 @@ Address  Value    Disassembly              Source
                                            ;--------------------------------------------------------
                                            ; File Created by SN-SDCC : SinoMCU ANSI-C Compiler
                                            ; Version 2.0.0 (Dec 11 2019) (MINGW32)
-                                           ; This file was generated Sat Aug 15 16:21:03 2026
+                                           ; This file was generated Fri Nov 27 17:32:28 2026
                                            ;--------------------------------------------------------
                                            ; MC32 port for the RISC core
                                            ;--------------------------------------------------------
@@ -5584,22 +5584,22 @@ Address  Value    Disassembly              Source
                                            ;;genSkipc:3291: created from rifx:013B5EFC
                                            ;	.line	486; "MC32P7351.c"	need_charge_cnt++;
                                            	INCR	_adc_scan_handle_need_charge_cnt_65536_91
-                                           ;;unsigned compare: left < lit(0xAB3420=11220000), size=4
+                                           ;;unsigned compare: left < lit(0x895440=9000000), size=4
                                            _00413_DS_
-                                           ;	.line	490; "MC32P7351.c"	if (charge_time_cnt >= ((u32)3 * 60 * 60 * 1000 + (u32)7 * 60 * 1000) && 0 == flag_is_led_breath_disable) // 3h7min
+                                           ;	.line	490; "MC32P7351.c"	if (charge_time_cnt >= ((u32)2 * 60 * 60 * 1000 + (u32)30 * 60 * 1000) && 0 == flag_is_led_breath_disable) // 2h30min
                                            	MOVAI	0x00
                                            	RSUBAR	(_charge_time_cnt + 3)
                                            	JBSET	PFLAG,2
                                            	GOTO	_00646_DS_
-                                           	MOVAI	0xab
+                                           	MOVAI	0x89
                                            	RSUBAR	(_charge_time_cnt + 2)
                                            	JBSET	PFLAG,2
                                            	GOTO	_00646_DS_
-                                           	MOVAI	0x34
+                                           	MOVAI	0x54
                                            	RSUBAR	(_charge_time_cnt + 1)
                                            	JBSET	PFLAG,2
                                            	GOTO	_00646_DS_
-                                           	MOVAI	0x20
+                                           	MOVAI	0x40
                                            	RSUBAR	_charge_time_cnt
                                            _00646_DS_
                                            	JBSET	PFLAG,0

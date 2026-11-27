@@ -487,7 +487,7 @@ void adc_scan_handle(void)
             }
 
             // if (charge_time_cnt >= ((u32)3 * 10 * 1000) && 0 == flag_is_led_breath_disable) // TEST ONLY   30 s
-            if (charge_time_cnt >= ((u32)3 * 60 * 60 * 1000 + (u32)7 * 60 * 1000) && 0 == flag_is_led_breath_disable) // 3h7min
+            if (charge_time_cnt >= ((u32)2 * 60 * 60 * 1000 + (u32)30 * 60 * 1000) && 0 == flag_is_led_breath_disable) // 2h30min
             {
                 // 如果充电已经累计了一定时间
                 // LED_CHARGING_OFF(); // 关闭充电指示灯
