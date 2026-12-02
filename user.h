@@ -113,8 +113,8 @@
 // #define LOW_BATTERY_AD_VAL (2794) // 低电量对应的ad值 (2794,对应6.4V)
 
 // #define SHUT_DOWN_AD_VAL (2794) // 关机电压对应的ad值(2794,对应6.4V，实际测试是在6.45~6.46V左右关机)
-// #define SHUT_DOWN_AD_VAL (2750) // 关机电压对应的ad值(2750,对应6.3V)
-#define SHUT_DOWN_AD_VAL (2707) // 关机电压对应的ad值(2707,对应6.2V)
+#define SHUT_DOWN_AD_VAL (2750) // 关机电压对应的ad值(2750,对应6.3V)
+// #define SHUT_DOWN_AD_VAL (2707) // 关机电压对应的ad值(2707,对应6.2V)
 
 // ===================================================
 // 充电相关配置                                      //
